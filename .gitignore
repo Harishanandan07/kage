@@ -1,0 +1,6 @@
+# build output
+/kage
+src/*.o
+# root filesystems (built by scripts/make_rootfs.sh, never committed)
+rootfs/
+rootfs-lite/
